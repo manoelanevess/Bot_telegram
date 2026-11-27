@@ -1,0 +1,4 @@
+google-auth[requests]>=2.38,<3
+python-dotenv>=1,<2
+requests>=2.32.4,<3
+tzdata>=2025.2
